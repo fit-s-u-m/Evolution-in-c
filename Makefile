@@ -4,7 +4,7 @@ CFLAGS = -Wall -Wextra
 LIBS =  -lraylib -lm -ldl -lrt
 
 OUT = game
-SRC = main.c
+SRC = main.c object.c vec.c
 
 
 $(OUT): $(SRC)
