@@ -46,7 +46,7 @@ int main(void)
   float windStrength = 20.0f * sinf(time * 20.0f);
   Force wind = {
     .vec = (vec2){
-      .x = windStrength,
+      .x = 20.0,
       .y = 0
     },
 
